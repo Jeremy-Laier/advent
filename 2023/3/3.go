@@ -47,12 +47,14 @@ func isSymbol(s string) bool {
 
 // for each row build
 func pt1(engine [][]string) int {
-	for i, row := range engine {
+	/*
+		for i, row := range engine {
 
-		for _, part := range row {
+			for _, part := range row {
 
+			}
 		}
-	}
 
+	*/
 	return 0
 }
